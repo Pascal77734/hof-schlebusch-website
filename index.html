@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hof Schlebusch – Bio-Gemüse aus eigenem Anbau</title>
+<meta name="description" content="Bio-Gemüse von Berthold Schlebusch GbR: frisch geerntet, nachhaltig angebaut, zuverlässig geliefert an den Großhandel.">
+<style>
+:root{
+  --green:#2f7d4f; --green-dark:#1f5a38; --green-soft:#eaf4ee; --sand:#faf8f3;
+  --text:#23302a; --muted:#5f6f66; --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:#fff;line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+
+header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid #eef0ec;z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;color:var(--green-dark);text-decoration:none;font-size:1.15rem;letter-spacing:.2px}
+nav a{margin-left:24px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav a:hover{color:var(--green)}
+nav a.nav-cta{margin-left:24px;background:var(--green-soft);color:var(--green-dark);padding:8px 14px;border-radius:999px;font-weight:600}
+nav a.nav-cta:hover{background:var(--green);color:#fff}
+
+.hero{background:linear-gradient(160deg,var(--green-soft),#fff 70%);padding:96px 0 88px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.15;color:var(--green-dark);max-width:16ch;margin-bottom:20px}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:52ch;margin-bottom:32px}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:600;transition:.2s}
+.btn:hover{background:var(--green-dark);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--green-dark);border:2px solid var(--green);margin-left:12px}
+.btn.ghost:hover{background:var(--green-soft)}
+
+section{padding:80px 0}
+section.alt{background:var(--sand)}
+h2{font-size:clamp(1.6rem,3vw,2.1rem);color:var(--green-dark);margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-bottom:40px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;border:1px solid #e8ece6;border-radius:var(--radius);padding:28px}
+.alt .card{border-color:transparent}
+.card h3{font-size:1.1rem;margin-bottom:8px;color:var(--green-dark)}
+.card p{color:var(--muted);font-size:.97rem}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-size:1.3rem;margin-bottom:16px}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.photo{aspect-ratio:4/3;border-radius:var(--radius);background:linear-gradient(135deg,#bfe0cb,#7fb994);display:grid;place-items:center;color:#fff;font-weight:600;text-align:center;padding:16px}
+ul.check{list-style:none;margin-top:16px}
+ul.check li{padding-left:28px;margin-bottom:10px;position:relative}
+ul.check li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+
+.contact{background:var(--green-dark);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#cfe5d7}
+.contact a{color:#fff}
+.contact-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.contact-box strong{display:block;color:#9fd0b2;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;margin-bottom:4px}
+
+footer{padding:28px 0;font-size:.9rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{margin-left:16px;text-decoration:none}
+
+@media(max-width:720px){
+  nav a:not(:last-child){display:none}
+  .split{grid-template-columns:1fr}
+  .btn.ghost{margin:12px 0 0}
+  section{padding:56px 0}
+  .hero{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Hof Schlebusch</a>
+    <nav>
+      <a href="#sortiment">Sortiment</a>
+      <a href="#anbau">Anbau</a>
+      <a href="#haendler">Für Händler</a>
+      <a href="konformitaetserklaerung.html" class="nav-cta">Konformitätserklärung</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <h1>Bio-Gemüse, das nach Heimat schmeckt.</h1>
+      <p>Wir ziehen unser Gemüse mit Sorgfalt auf unseren Feldern auf und liefern frisch geerntet an den Großhandel – zuverlässig, nachhaltig, in Bio-Qualität.</p>
+      <a class="btn" href="#kontakt">Anfrage stellen</a>
+      <a class="btn ghost" href="konformitaetserklaerung.html">Konformitätserklärung</a>
+    </div>
+  </div>
+
+  <section id="sortiment">
+    <div class="wrap">
+      <h2>Unser Sortiment</h2>
+      <p class="lead">Saisonal und in wechselnden Sorten. Eine Auswahl aus unserem Anbau (Platzhalter):</p>
+      <div class="grid">
+        <div class="card"><div class="icon">🥕</div><h3>Wurzelgemüse</h3><p>Möhren, Rote Bete, Sellerie, Pastinaken.</p></div>
+        <div class="card"><div class="icon">🥬</div><h3>Blattgemüse</h3><p>Salate, Spinat, Mangold, Grünkohl.</p></div>
+        <div class="card"><div class="icon">🍅</div><h3>Fruchtgemüse</h3><p>Tomaten, Gurken, Zucchini, Paprika.</p></div>
+        <div class="card"><div class="icon">🥦</div><h3>Kohlgemüse</h3><p>Brokkoli, Blumenkohl, Kohlrabi, Weißkohl.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="anbau" class="alt">
+    <div class="wrap split">
+      <div>
+        <h2>Anbau mit Verantwortung</h2>
+        <p class="lead" style="margin-bottom:0">Gesunde Böden sind unsere Grundlage. Wir arbeiten ohne chemisch-synthetische Pflanzenschutzmittel und mit Respekt vor Natur und Jahreszeiten.</p>
+        <ul class="check">
+          <li>Kontrollierter Bio-Anbau (Zertifizierung: Platzhalter)</li>
+          <li>Fruchtfolge und natürliche Bodenpflege</li>
+          <li>Kurze Wege von Feld zu Lager</li>
+          <li>Frische Ernte, schonende Verarbeitung</li>
+        </ul>
+      </div>
+      <div class="photo">Platzhalter: Foto vom Feld oder der Ernte</div>
+    </div>
+  </section>
+
+  <section id="haendler">
+    <div class="wrap">
+      <h2>Für Großhändler</h2>
+      <p class="lead">Ein verlässlicher Partner – von der Anbauplanung bis zur Lieferung.</p>
+      <div class="grid">
+        <div class="card"><h3>Planbare Mengen</h3><p>Abstimmung der Anbaumengen vor der Saison.</p></div>
+        <div class="card"><h3>Regelmäßige Lieferung</h3><p>Feste Liefertage, einheitliche Verpackung.</p></div>
+        <div class="card"><h3>Rückverfolgbar</h3><p>Chargenkennzeichnung und Bio-Zertifikate auf Anfrage.</p></div>
+        <div class="card"><h3>Persönlicher Kontakt</h3><p>Direkter Draht zum Hof, ohne Umwege.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ueber" class="alt">
+    <div class="wrap split">
+      <div class="photo">Platzhalter: Foto vom Team / Betreiber</div>
+      <div>
+        <h2>Über uns</h2>
+        <p class="lead" style="margin-bottom:0">Platzhalter: Kurze Geschichte des Hofs, seit wann es ihn gibt, wer dahintersteht und was euch wichtig ist. Zwei bis drei Sätze genügen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontakt" class="contact">
+    <div class="wrap">
+      <h2>Kontakt</h2>
+      <p class="lead">Sie möchten unser Gemüse in Ihr Sortiment aufnehmen? Wir freuen uns auf Ihre Nachricht.</p>
+      <div class="contact-box">
+        <div><strong>Ansprechpartner</strong>Berthold Schlebusch</div>
+        <div><strong>Telefon</strong><a href="tel:+492856762">+49 2856 762</a></div>
+        <div><strong>E-Mail</strong><a href="mailto:b.schlebusch@t-online.de">b.schlebusch@t-online.de</a></div>
+        <div><strong>Adresse</strong>Kapellenweg 11<br>46499 Hamminkeln</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hof Schlebusch</span>
+    <span><a href="konformitaetserklaerung.html">Konformitätserklärung</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
